@@ -5,5 +5,6 @@ There is a ton of wedding pressure and expectations from wedding venues, wedding
 As part of our wedding website, we have customized some aspects of the Activello theme to improve the look and feel for our wedding blog, and our keeping it open source in the event that others could benefit from these tweaks as well.
 
 Border radius applied to images to make them look smoother.
+
 Navigation links updated to use wp page navi.
 
